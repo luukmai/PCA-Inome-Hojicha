@@ -159,4 +159,5 @@ new MutationObserver(ms=>ms.forEach(m=>{if(m.type==="childList")m.addedNodes.for
 window.addEventListener("message",e=>{if(e.data&&e.data.type==="enose-language"&&(e.data.lang==="th"||e.data.lang==="en"))setLang(e.data.lang)});
 window.parent.postMessage({type:"enose-language-request"},"*");
 })();
-</script></body></html>
+</script><script>(function(){try{var v=localStorage.getItem("enoseLang");if(v&&window.setLang)setLang(v);["idTH","idEN"].forEach(function(i){document.getElementById(i).addEventListener("click",function(){try{localStorage.setItem("enoseLang",i=="idTH"?"th":"en")}catch(e){}})})}catch(e){}})()</script>
+</body></html>

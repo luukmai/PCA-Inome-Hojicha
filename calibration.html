@@ -62,4 +62,5 @@ Plotly.newPlot("predPlot",traces,{paper_bgcolor:"#fffdf7",plot_bgcolor:"#fffdf7"
 const sensors=["G2","G3","G5","G6","G10","G11","G13","G14"];
 const prof={"C:H 75:25":[8.7742,13.4290,24.3582,15.9914,12.0089,16.1668,23.6915,16.5850],"C:H 50:50":[16.7697,20.9767,34.1758,20.6236,22.2571,20.0644,38.2571,24.4676],"C:H 25:75":[12.1909,20.6005,34.1670,15.6694,23.1837,10.4316,38.5196,24.7234]};
 Plotly.newPlot("sensorPlot",Object.entries(prof).map(([name,y])=>({type:"scatter",mode:"lines+markers",name,x:sensors,y,line:{width:2},marker:{size:8}})),{paper_bgcolor:"#fffdf7",plot_bgcolor:"#fffdf7",font:{color:"#344330"},margin:{l:60,r:20,t:20,b:55},xaxis:{title:"Sensor",gridcolor:"#e5e2d8"},yaxis:{title:"Mean response (raw units)",gridcolor:"#e5e2d8"},legend:{orientation:"h",y:1.15}},{responsive:true,displaylogo:false});
-</script></body></html>
+</script><script src="i18n.js"></script>
+</body></html>

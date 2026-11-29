@@ -30,4 +30,5 @@ const aromaZ=[[3.258676,3.022735,0,0],[0,0,0,0],[123.593339,198.760561,245.16424
 const aromaY=['Roasted/Nutty','Sweet/Caramel','Floral','Fruity/Citrus','Green/Herbal','Smoky/Spicy/Sulfurous'];
 Plotly.newPlot('aromaHeat',[{type:'heatmap',x:cols,y:aromaY,z:aromaZ,colorscale:'YlOrBr',text:aromaZ.map(r=>r.map(v=>v.toFixed(2))),texttemplate:'%{text}',colorbar:{title:'Relative OAV'}}],{...common,margin:{l:190,r:30,t:25,b:65}},{responsive:true,displaylogo:false});
 Plotly.newPlot('tpcChart',[{type:'bar',x:['E 100×','EF 100×','E 10×','EF 10×'],y:[1368.81,1754.72,1061.32,942.75],marker:{color:['#557b63','#c29b63','#557b63','#c29b63']},text:['1,368.81','1,754.72','1,061.32','942.75'],textposition:'outside'}],{...common,yaxis:{title:'TPC (µg GAE/mL)',rangemode:'tozero',gridcolor:'#edf0ea'},xaxis:{gridcolor:'#edf0ea'}},{responsive:true,displaylogo:false});
-</script></body></html>
+</script><script src="../i18n.js"></script>
+</body></html>
