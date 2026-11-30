@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Inter,'Noto Sans Thai',Arial,sans-serif">
+<rect width="960" height="420" fill="#fff"/>
+<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6b49" stop-opacity=".28"/><stop offset="1" stop-color="#2f6b49" stop-opacity=".04"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0803c" stop-opacity=".30"/><stop offset="1" stop-color="#e0803c" stop-opacity=".05"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d8a80"/></marker></defs>
+<rect x="24" y="24" width="500" height="372" rx="18" fill="#fbfcf8" stroke="#e3e9dc"/>
+<rect x="548" y="24" width="388" height="372" rx="18" fill="#f3f7ee" stroke="#e3e9dc"/>
+<g stroke="#7d8a80" stroke-width="2" fill="none"><path d="M64 340V84" marker-end="url(#ar)"/><path d="M64 340H500" marker-end="url(#ar)"/></g>
+<text x="52" y="212" font-size="13" fill="#6b7a70" text-anchor="middle" transform="rotate(-90 52 212)">Sensor response</text>
+<text x="480" y="364" font-size="13" fill="#6b7a70" text-anchor="end">Time</text>
+<path d="M80 340C130 340 200 110 300 110L300 340Z" fill="url(#g1)"/>
+<path d="M300 110C360 110 392 320 416 340L416 340L300 340Z" fill="url(#g2)"/>
+<g stroke="#b9c6bc" stroke-dasharray="5 5" stroke-width="1.5"><line x1="300" y1="100" x2="300" y2="340"/><line x1="416" y1="300" x2="416" y2="340"/></g>
+<path d="M80 340C130 340 200 110 300 110" fill="none" stroke="#2f6b49" stroke-width="5" stroke-linecap="round"/>
+<path d="M300 110C360 110 392 320 416 340" fill="none" stroke="#e0803c" stroke-width="5" stroke-linecap="round"/>
+<path d="M416 340H452" fill="none" stroke="#8a9a8f" stroke-width="5" stroke-linecap="round"/>
+<g font-size="14" font-weight="700" text-anchor="middle">
+<rect x="120" y="372" width="140" height="30" rx="15" fill="#e3f0e7"/><text x="190" y="392" fill="#2f6b49">Sampling · 120 s</text>
+<rect x="300" y="372" width="116" height="30" rx="15" fill="#fbe8d8"/><text x="358" y="392" fill="#b85d1c">Purging · 60 s</text>
+<rect x="424" y="302" width="92" height="26" rx="13" fill="#eceff0"/><text x="470" y="320" fill="#5f6d64">Resting · 10 s</text></g>
+<g><rect x="80" y="44" width="150" height="38" rx="19" fill="#dcebf7" stroke="#2f7fc0" stroke-width="1.5"/><path d="M96 63h26m-6-6l6 6-6 6" fill="none" stroke="#2f7fc0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="132" y="68" font-size="16" font-weight="700" fill="#1f5f96">Flow 200</text></g>
+<text x="742" y="62" font-size="15" font-weight="700" fill="#2f6b49" text-anchor="middle">Response shapes seen</text>
+<text x="742" y="82" font-size="12" fill="#6b7a70" text-anchor="middle">one cycle can look different</text>
+<g><circle cx="604" cy="108" r="15" fill="#2f6b49"/><text x="604" y="113" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text><g transform="translate(650,86)"><path d="M0 44Q60 -30 120 44" fill="none" stroke="#2f6b49" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><line x1="650" x2="770" y1="131" y2="131" stroke="#c9d6cb" stroke-width="1.5"/></g><g><circle cx="604" cy="186" r="15" fill="#2f6b49"/><text x="604" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text><g transform="translate(650,164)"><path d="M0 44C10 5 35 -2 55 6C85 18 105 36 120 44" fill="none" stroke="#2f6b49" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><line x1="650" x2="770" y1="209" y2="209" stroke="#c9d6cb" stroke-width="1.5"/></g><g><circle cx="604" cy="264" r="15" fill="#2f6b49"/><text x="604" y="269" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text><g transform="translate(650,242)"><path d="M5 44L30 6H90L115 44" fill="none" stroke="#2f6b49" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><line x1="650" x2="770" y1="287" y2="287" stroke="#c9d6cb" stroke-width="1.5"/></g><g><circle cx="604" cy="342" r="15" fill="#2f6b49"/><text x="604" y="347" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text><g transform="translate(650,320)"><path d="M5 44L62 0L119 44" fill="none" stroke="#2f6b49" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><line x1="650" x2="770" y1="365" y2="365" stroke="#c9d6cb" stroke-width="1.5"/></g>
+</svg>
